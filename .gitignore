@@ -1,0 +1,14 @@
+target/
+uploads/
+*.log
+*.class
+.env
+.env.*
+application-local.properties
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+.mvn/wrapper/maven-wrapper.jar
+test-output.txt
